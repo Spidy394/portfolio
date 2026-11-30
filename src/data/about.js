@@ -15,6 +15,25 @@ export const educationData = [
 
 export const workExperience = [
   {
+    role: "AI + Full-Stack Developer Intern",
+    company: "Udhi Technologies",
+    dates: "Nov 2026 - Present",
+    current: true,
+    location: "Remote · India",
+    description:
+      "Internship • Joined 30 November 2026. Developing AI-powered content-generation pipelines with Python, LLMs, prompt engineering, and structured outputs; building AI evaluation frameworks, automated quality checks, and model performance optimizations; reducing inference costs and response latency; and delivering scalable backend APIs and interactive frontend features.",
+    skills: [
+      "Python",
+      "Node.js",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "LLMs",
+      "Prompt Engineering",
+      "AI Evaluation",
+    ],
+  },
+  {
     role: "SDE Intern",
     company: "Synapsis Medical Technologies Inc.",
     companyLogo: "/synapsis-logo.png",
