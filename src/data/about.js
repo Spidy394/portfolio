@@ -37,8 +37,7 @@ export const workExperience = [
     role: "SDE Intern",
     company: "Synapsis Medical Technologies Inc.",
     companyLogo: "/synapsis-logo.png",
-    dates: "Jul 2026 - Present",
-    current: true,
+    dates: "Jul 2026 - Nov 2026",
     location: "Remote · Edmonton, CA",
     description:
       "Built IntelliCube, an epilepsy patient-education app with React Native & Expo — gamified modules, onboarding, auth, and Supabase-backed progress. Redesigned Next.js marketing sites with animations and SEO, cutting image payloads from ~13 MB to 330 KB. Shipped to production via Firebase Hosting & GitHub Actions CI/CD.",
